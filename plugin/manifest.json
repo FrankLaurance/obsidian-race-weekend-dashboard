@@ -1,0 +1,9 @@
+{
+  "id": "race-weekend-dashboard",
+  "name": "Race Weekend Dashboard",
+  "version": "0.1.0",
+  "minAppVersion": "1.5.0",
+  "description": "Browse race weekend schedules, results, standings and points charts in Obsidian.",
+  "author": "Frank",
+  "isDesktopOnly": false
+}
