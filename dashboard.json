@@ -5,8 +5,8 @@
   "seasons": [
     2026
   ],
-  "updated_at": "2026-12-10T02:28:24+00:00",
-  "last_successful_update": "2026-12-10T02:28:24+00:00",
+  "updated_at": "2026-12-11T02:26:46+00:00",
+  "last_successful_update": "2026-12-11T02:26:46+00:00",
   "source": {
     "name": "Jolpica F1",
     "url": "https://github.com/jolpica/jolpica-f1",
@@ -20334,9 +20334,9 @@
       "team": "Mercedes",
       "position": 1,
       "position_text": null,
-      "q1": "",
-      "q2": "",
-      "q3": "",
+      "q1": "1:22.557",
+      "q2": "1:22.079",
+      "q3": "1:21.695",
       "source_url": "https://api.jolpi.ca/ergast/f1/2026/qualifying.json"
     },
     {
@@ -20352,9 +20352,9 @@
       "team": "Mercedes",
       "position": 2,
       "position_text": null,
-      "q1": "",
-      "q2": "",
-      "q3": "",
+      "q1": "1:22.708",
+      "q2": "1:22.373",
+      "q3": "1:21.823",
       "source_url": "https://api.jolpi.ca/ergast/f1/2026/qualifying.json"
     },
     {
@@ -20370,9 +20370,9 @@
       "team": "McLaren",
       "position": 3,
       "position_text": null,
-      "q1": "",
-      "q2": "",
-      "q3": "",
+      "q1": "1:22.993",
+      "q2": "1:22.540",
+      "q3": "1:22.175",
       "source_url": "https://api.jolpi.ca/ergast/f1/2026/qualifying.json"
     },
     {
@@ -20388,9 +20388,9 @@
       "team": "McLaren",
       "position": 4,
       "position_text": null,
-      "q1": "",
-      "q2": "",
-      "q3": "",
+      "q1": "1:23.165",
+      "q2": "1:22.615",
+      "q3": "1:22.245",
       "source_url": "https://api.jolpi.ca/ergast/f1/2026/qualifying.json"
     },
     {
@@ -20406,9 +20406,9 @@
       "team": "Red Bull",
       "position": 5,
       "position_text": null,
-      "q1": "",
-      "q2": "",
-      "q3": "",
+      "q1": "1:22.858",
+      "q2": "1:22.344",
+      "q3": "1:22.291",
       "source_url": "https://api.jolpi.ca/ergast/f1/2026/qualifying.json"
     },
     {
@@ -20424,9 +20424,9 @@
       "team": "Red Bull",
       "position": 6,
       "position_text": null,
-      "q1": "",
-      "q2": "",
-      "q3": "",
+      "q1": "1:22.833",
+      "q2": "1:22.435",
+      "q3": "1:22.332",
       "source_url": "https://api.jolpi.ca/ergast/f1/2026/qualifying.json"
     },
     {
@@ -20442,9 +20442,9 @@
       "team": "Ferrari",
       "position": 7,
       "position_text": null,
-      "q1": "",
-      "q2": "",
-      "q3": "",
+      "q1": "1:23.369",
+      "q2": "1:23.005",
+      "q3": "1:22.955",
       "source_url": "https://api.jolpi.ca/ergast/f1/2026/qualifying.json"
     },
     {
@@ -20460,9 +20460,9 @@
       "team": "RB F1 Team",
       "position": 8,
       "position_text": null,
-      "q1": "",
-      "q2": "",
-      "q3": "",
+      "q1": "1:23.438",
+      "q2": "1:23.071",
+      "q3": "1:23.032",
       "source_url": "https://api.jolpi.ca/ergast/f1/2026/qualifying.json"
     },
     {
@@ -20478,9 +20478,9 @@
       "team": "Ferrari",
       "position": 9,
       "position_text": null,
-      "q1": "",
-      "q2": "",
-      "q3": "",
+      "q1": "1:23.550",
+      "q2": "1:23.118",
+      "q3": "1:23.108",
       "source_url": "https://api.jolpi.ca/ergast/f1/2026/qualifying.json"
     },
     {
@@ -20496,9 +20496,9 @@
       "team": "RB F1 Team",
       "position": 10,
       "position_text": null,
-      "q1": "",
-      "q2": "",
-      "q3": "",
+      "q1": "1:24.100",
+      "q2": "1:23.127",
+      "q3": "1:23.134",
       "source_url": "https://api.jolpi.ca/ergast/f1/2026/qualifying.json"
     },
     {
@@ -20514,8 +20514,8 @@
       "team": "Haas F1 Team",
       "position": 11,
       "position_text": null,
-      "q1": "",
-      "q2": "",
+      "q1": "1:23.819",
+      "q2": "1:23.367",
       "q3": null,
       "source_url": "https://api.jolpi.ca/ergast/f1/2026/qualifying.json"
     },
@@ -20532,8 +20532,8 @@
       "team": "Alpine F1 Team",
       "position": 12,
       "position_text": null,
-      "q1": "",
-      "q2": "",
+      "q1": "1:23.675",
+      "q2": "1:23.568",
       "q3": null,
       "source_url": "https://api.jolpi.ca/ergast/f1/2026/qualifying.json"
     },
@@ -20550,8 +20550,8 @@
       "team": "Audi",
       "position": 13,
       "position_text": null,
-      "q1": "",
-      "q2": "",
+      "q1": "1:23.985",
+      "q2": "1:23.654",
       "q3": null,
       "source_url": "https://api.jolpi.ca/ergast/f1/2026/qualifying.json"
     },
@@ -20568,8 +20568,8 @@
       "team": "Alpine F1 Team",
       "position": 14,
       "position_text": null,
-      "q1": "",
-      "q2": "",
+      "q1": "1:24.274",
+      "q2": "1:23.659",
       "q3": null,
       "source_url": "https://api.jolpi.ca/ergast/f1/2026/qualifying.json"
     },
@@ -20586,8 +20586,8 @@
       "team": "Haas F1 Team",
       "position": 15,
       "position_text": null,
-      "q1": "",
-      "q2": "",
+      "q1": "1:24.026",
+      "q2": "1:23.863",
       "q3": null,
       "source_url": "https://api.jolpi.ca/ergast/f1/2026/qualifying.json"
     },
@@ -20604,8 +20604,8 @@
       "team": "Audi",
       "position": 16,
       "position_text": null,
-      "q1": "",
-      "q2": "",
+      "q1": "1:23.867",
+      "q2": "1:23.899",
       "q3": null,
       "source_url": "https://api.jolpi.ca/ergast/f1/2026/qualifying.json"
     },
@@ -20622,7 +20622,7 @@
       "team": "Williams",
       "position": 17,
       "position_text": null,
-      "q1": "",
+      "q1": "1:24.370",
       "q2": null,
       "q3": null,
       "source_url": "https://api.jolpi.ca/ergast/f1/2026/qualifying.json"
@@ -20640,7 +20640,7 @@
       "team": "Williams",
       "position": 18,
       "position_text": null,
-      "q1": "",
+      "q1": "1:24.552",
       "q2": null,
       "q3": null,
       "source_url": "https://api.jolpi.ca/ergast/f1/2026/qualifying.json"
@@ -20658,7 +20658,7 @@
       "team": "Aston Martin",
       "position": 19,
       "position_text": null,
-      "q1": "",
+      "q1": "1:24.710",
       "q2": null,
       "q3": null,
       "source_url": "https://api.jolpi.ca/ergast/f1/2026/qualifying.json"
@@ -20676,7 +20676,7 @@
       "team": "Aston Martin",
       "position": 20,
       "position_text": null,
-      "q1": "",
+      "q1": "1:25.250",
       "q2": null,
       "q3": null,
       "source_url": "https://api.jolpi.ca/ergast/f1/2026/qualifying.json"
@@ -20694,7 +20694,7 @@
       "team": "Cadillac F1 Team",
       "position": 21,
       "position_text": null,
-      "q1": "",
+      "q1": "1:25.363",
       "q2": null,
       "q3": null,
       "source_url": "https://api.jolpi.ca/ergast/f1/2026/qualifying.json"
@@ -20712,7 +20712,7 @@
       "team": "Cadillac F1 Team",
       "position": 22,
       "position_text": null,
-      "q1": "",
+      "q1": "1:25.799",
       "q2": null,
       "q3": null,
       "source_url": "https://api.jolpi.ca/ergast/f1/2026/qualifying.json"
