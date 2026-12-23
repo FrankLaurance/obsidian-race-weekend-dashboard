@@ -5,8 +5,8 @@
   "seasons": [
     2026
   ],
-  "updated_at": "2026-12-22T02:19:58+00:00",
-  "last_successful_update": "2026-12-22T02:19:58+00:00",
+  "updated_at": "2026-12-23T02:19:58+00:00",
+  "last_successful_update": "2026-12-23T02:19:58+00:00",
   "source": {
     "name": "Jolpica F1",
     "url": "https://github.com/jolpica/jolpica-f1",
@@ -3614,7 +3614,7 @@
       "team": "Audi",
       "position": 11,
       "position_text": "11",
-      "grid": 16,
+      "grid": 23,
       "points": 0.0,
       "laps": 78,
       "status": "Finished",
@@ -5220,7 +5220,7 @@
       "team": "Aston Martin",
       "position": 18,
       "position_text": "18",
-      "grid": 21,
+      "grid": 23,
       "points": 0.0,
       "laps": 51,
       "status": "Lapped",
@@ -10940,7 +10940,7 @@
       "team": "RB F1 Team",
       "position": 14,
       "position_text": "14",
-      "grid": 7,
+      "grid": 23,
       "points": 0.0,
       "laps": 50,
       "status": "Finished",
